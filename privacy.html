@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BrioDesk</title>
+  <meta name="description" content="Privacy policy and Android permission disclosures for BrioDesk." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="index.html" class="brand">Brio<span>Desk</span></a>
+      <nav class="nav-links">
+        <a href="index.html" >Home</a>
+        <a href="partners.html" >Partners</a>
+        <a href="privacy.html" class="active">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero legal">
+      <div class="eyebrow">Effective Date: December 14, 2026</div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">
+        BrioDesk is built for private, user-initiated remote screen sharing and device control.
+        This policy explains what permissions BrioDesk requests, what limited data is processed, and how we protect your privacy.
+      </p>
+
+      <h2>1. Zero Screen Recording or Media Storage</h2>
+      <p>
+        Screen video streams, remote touch coordinates, laser annotations, and clipboard sync payloads are transmitted
+        in real time over encrypted peer-to-peer WebRTC connections (DTLS-SRTP) only during an active session
+        explicitly approved by the device owner. BrioDesk does not record, inspect, archive, or sell your screen content.
+      </p>
+
+      <h2>2. Sensitive Android Permissions Disclosure</h2>
+      <ul class="list">
+        <li><strong>Screen Capture (MediaProjection):</strong> Used strictly to capture and stream the host device screen after the user taps explicit Android system consent for each session.</li>
+        <li><strong>Accessibility Service (AccessibilityService API):</strong> Used solely to dispatch remote touch gestures, scrolling, back/home navigation, and remote text/paste actions requested by the connected viewer during an active session. BrioDesk does not harvest passwords, messages, or background window activity when idle.</li>
+        <li><strong>Display Over Other Apps (System Alert Window):</strong> Used to display the live session status pill and temporary pass-through laser pointer annotations.</li>
+        <li><strong>Clipboard Access:</strong> Used only when the user explicitly taps Send Clip, Get Clip, or remote text input during a live session.</li>
+      </ul>
+
+      <h2>3. Data We Collect &amp; Why</h2>
+      <ul class="list">
+        <li><strong>Device Identifier &amp; License Status:</strong> A generated device ID, trial start timestamp, and paid license expiry timestamp are stored on our signaling server solely to enforce the 5-day free trial and active subscriptions.</li>
+        <li><strong>Transient Signaling Metadata:</strong> Temporary room IDs and WebRTC connection offers/answers are relayed in memory only while establishing a live session and are discarded immediately when the session closes.</li>
+        <li><strong>Payment &amp; Partner Records:</strong> If you activate a paid plan or register as a partner, we store your transaction reference, promo/partner code, and submitted payout details to activate licenses and settle partner payouts.</li>
+      </ul>
+
+      <h2>4. Data Sharing &amp; Security</h2>
+      <p>
+        We do not sell or rent user data to third-party advertisers. All signaling runs over HTTPS/WSS (TLS) and media
+        channels use WebRTC encryption.
+      </p>
+
+      <h2>5. Your Rights &amp; Data Deletion</h2>
+      <p>
+        You can revoke Screen Capture or Accessibility permissions at any time in Android Settings and uninstall the app.
+        To request deletion of your device license record or partner registration details, email
+        <a href="mailto:100techtoi@gmail.com">100techtoi@gmail.com</a> with your Device ID or registered details.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        BrioDesk Support &middot; Email: <a href="mailto:100techtoi@gmail.com">100techtoi@gmail.com</a>
+      </p>
+    </section>
+
+  </main>
+  <footer>
+    <div class="wrap foot-row">
+      <div>&copy; 2026 BrioDesk. Support: <a href="mailto:100techtoi@gmail.com">100techtoi@gmail.com</a></div>
+      <div><a href="partners.html">Partner Program</a> &middot; <a href="privacy.html">Privacy Policy</a></div>
+    </div>
+  </footer>
+</body>
+</html>
