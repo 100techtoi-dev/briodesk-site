@@ -96,6 +96,35 @@
       </nav>
     </div>
   </header>
+  <div id="ref-banner" style="display:none;background:linear-gradient(90deg,#064e3b,#0c4a6e);border-bottom:1px solid rgba(52,211,153,0.45);padding:10px 16px;text-align:center;font-size:13.5px;color:#ecfdf5;">
+    <span id="ref-banner-text"></span>
+    <button id="ref-copy-btn" type="button" style="margin-left:10px;padding:4px 10px;border-radius:8px;border:1px solid #34d399;background:rgba(16,185,129,0.2);color:#ecfdf5;font-weight:700;cursor:pointer;">Copy Code</button>
+  </div>
+  <script>
+    (function(){
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const ref = (params.get("ref") || localStorage.getItem("brio_invited_ref") || "").trim().toUpperCase();
+        if (!ref || !ref.startsWith("BRIO-")) return;
+        fetch("https://briodesk-production.up.railway.app/api/affiliate/click?code=" + encodeURIComponent(ref))
+          .then(r => r.json())
+          .then(d => {
+            if (!d.ok) return;
+            localStorage.setItem("brio_invited_ref", d.code);
+            const bar = document.getElementById("ref-banner");
+            document.getElementById("ref-banner-text").innerHTML =
+              "<strong>Partner Offer Active (" + d.code + "):</strong> Try free 5 days, then enter code <strong>" + d.code + "</strong> in-app for <strong>₹" + (d.offer_price_inr || "199") + " Month-1</strong> (Save ₹300)";
+            bar.style.display = "block";
+            document.getElementById("ref-copy-btn").onclick = function() {
+              navigator.clipboard.writeText(d.code);
+              this.textContent = "Copied!";
+              setTimeout(() => this.textContent = "Copy Code", 1500);
+            };
+          }).catch(() => {});
+      } catch (_) {}
+    })();
+  </script>
+
   <main class="wrap">
     <section class="hero">
       <div class="eyebrow">5-Day Free Trial &middot; No Card Needed</div>
