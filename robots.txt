@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://100techtoi-dev.github.io/briodesk-site/sitemap.xml
