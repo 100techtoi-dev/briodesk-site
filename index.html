@@ -16,7 +16,7 @@
   <meta property="og:url" content="https://100techtoi-dev.github.io/briodesk-site/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="BrioDesk — Low-Heat Android Remote Control App" />
-  <meta name="twitter:description" content="Full 9-feature Android remote control & MDM-Lite suite over 4G/5G. 5-day free trial, ₹399/mo India (₹299 with Partner Code), $5.99/mo Global." />
+  <meta name="twitter:description" content="Full 9-feature Android remote control & MDM-Lite suite over 4G/5G. 5-day free trial, direct Pro plans for India & Global." />
   <link rel="stylesheet" href="style.css" />
   <script type="application/ld+json">
   {
@@ -35,7 +35,7 @@
           "@type": "Offer",
           "price": "399",
           "priceCurrency": "INR",
-          "description": "5-day free trial with no card required. India Pro: ₹399/month (₹299/month with a Partner Code — 25% OFF). International: $5.99/month (₹549)."
+          "description": "5-day free trial with no card required. Direct Pro plans for India and international users with no locked annual contracts."
         },
         "author": {
           "@type": "Person",
@@ -86,7 +86,7 @@
             "name": "How much does BrioDesk cost after the 5-day free trial?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every new device gets a 5-day free trial with no credit or debit card required and no forced auto-debit. Standard India Pro pricing is ₹399/month via UPI (or ₹299/month — 25% OFF — with any Partner Code), and International Pro is $5.99/month (₹549) with no locked annual contracts."
+              "text": "Every new device gets a 5-day free trial with no credit or debit card required and no forced auto-debit. Direct monthly Pro plans are available with no locked annual contracts."
             }
           },
           {
@@ -117,41 +117,11 @@
       <a href="index.html" class="brand">Brio<span>Desk</span></a>
       <nav class="nav-links">
         <a href="index.html" class="active">Home</a>
-        <a href="partners.html" >Partners</a>
         <a href="privacy.html" >Privacy</a>
       </nav>
     </div>
   </header>
-  <div id="ref-banner" style="display:none;background:linear-gradient(90deg,#064e3b,#0c4a6e);border-bottom:1px solid rgba(52,211,153,0.45);padding:10px 16px;text-align:center;font-size:13.5px;color:#ecfdf5;">
-    <span id="ref-banner-text"></span>
-    <button id="ref-copy-btn" type="button" style="margin-left:10px;padding:4px 10px;border-radius:8px;border:1px solid #34d399;background:rgba(16,185,129,0.2);color:#ecfdf5;font-weight:700;cursor:pointer;">Copy Code</button>
-  </div>
-  <script>
-    (function(){
-      try {
-        const params = new URLSearchParams(window.location.search);
-        const ref = (params.get("ref") || localStorage.getItem("brio_invited_ref") || "").trim().toUpperCase();
-        if (!ref || !ref.startsWith("BRIO-")) return;
-        fetch("https://briodesk-production.up.railway.app/api/affiliate/click?code=" + encodeURIComponent(ref))
-          .then(r => r.json())
-          .then(d => {
-            if (!d.ok) return;
-            localStorage.setItem("brio_invited_ref", d.code);
-            const bar = document.getElementById("ref-banner");
-            document.getElementById("ref-banner-text").innerHTML =
-              "<strong>Partner 25% OFF Active (" + d.code + "):</strong> Try free 5 days, then enter code <strong>" + d.code + "</strong> in-app for <strong>₹" + (d.offer_price_inr || "299") + "/month</strong> (Regular ₹399)";
-            bar.style.display = "block";
-            document.getElementById("ref-copy-btn").onclick = function() {
-              navigator.clipboard.writeText(d.code);
-              this.textContent = "Copied!";
-              setTimeout(() => this.textContent = "Copy Code", 1500);
-            };
-          }).catch(() => {});
-      } catch (_) {}
-    })();
-  </script>
-
-  <main class="wrap">
+<main class="wrap">
     <section class="hero">
       <div class="eyebrow">5-Day Free Trial &middot; No Card Needed</div>
       <h1>Fast, Cool Remote Control for Android &amp; Desktop</h1>
@@ -255,28 +225,18 @@
         <h3>BrioDesk Full Commercial Suite</h3>
         <div class="price-row">
           <span class="price-now">&#8377;399</span>
-          <span class="subnote">/ month (India Direct) &middot; <strong>&#8377;299/mo</strong> with Partner Code (25% OFF)</span>
+          <span class="subnote">/ month (Direct Pro Plan)</span>
         </div>
         <ul class="list">
           <li><strong>5-Day Full Free Trial:</strong> Test all 9 Pro features on your own devices before paying a single rupee.</li>
           <li><strong>India Standard:</strong> &#8377;399/month via UPI&mdash;no locked annual contracts or forced auto-debit.</li>
-          <li><strong>Have a Partner Code?</strong> Enter it in-app for <strong>25% OFF (&#8377;299/month)</strong>&mdash;save &#8377;100 instantly.</li>
           <li><strong>International Final Rate:</strong> <strong>$5.99/month (&#8377;549)</strong> for global users outside India.</li>
         </ul>
       </div>
     </section>
 
-    <section class="section" id="download-apk">
-      <h2>Earn With BrioDesk</h2>
-      <p class="lead">
-        Share BrioDesk with repair shops, IT support staff, or your audience. Buyers save <strong>25% (&#8377;299/mo instead of &#8377;399/mo)</strong> and you earn
-        <strong>25% one-time UPI payout (&#8377;74.75)</strong> on every verified activation.
-      </p>
-      <a class="btn btn-emerald" href="partners.html">View Partner Program</a>
-    </section>
 
-  
-    <section class="section" id="faq">
+<section class="section" id="faq">
       <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
         <details class="faq-item">
@@ -289,7 +249,7 @@
         </details>
         <details class="faq-item">
           <summary>What happens after the 5-day free trial ends?</summary>
-          <p>There is no credit card required and no automatic deduction. India Pro is &#8377;399/month via UPI (or &#8377;299/month with a Partner Code — 25% OFF), and International Pro is $5.99/month (&#8377;549)&mdash;a fraction of expensive commercial remote software.</p>
+          <p>There is no credit card required and no automatic deduction. Direct monthly Pro plans are available with no locked annual contracts&mdash;a fraction of expensive commercial remote software.</p>
         </details>
         <details class="faq-item">
           <summary>Why does BrioDesk ask for Accessibility permission on the host phone?</summary>
@@ -305,7 +265,7 @@
   <footer>
     <div class="wrap foot-row">
       <div>&copy; 2026 BrioDesk &middot; Built by <strong>MD Tausif</strong> (Kolkata, India) &middot; <a href="https://github.com/100techtoi-dev" target="_blank" rel="noopener">GitHub</a> &middot; <a href="mailto:briodesk.help@gmail.com">briodesk.help@gmail.com</a></div>
-      <div><a href="partners.html">Partner Program</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="refund.html">Refund Policy</a></div>
+      <div><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="refund.html">Refund Policy</a></div>
     </div>
   </footer>
 </body>
