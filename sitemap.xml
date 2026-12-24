@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://100techtoi-dev.github.io/briodesk-site/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://100techtoi-dev.github.io/briodesk-site/videos/</loc><lastmod>2026-12-24</lastmod></url>
+  <url>
+    <loc>https://100techtoi-dev.github.io/briodesk-site/videos/ep01-low-heat-h264.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://100techtoi-dev.github.io/briodesk-site/videos/media/ep01-low-heat-h264.jpg</video:thumbnail_loc>
+      <video:title>BrioDesk Feature Ep 01/20: Low-Heat Hardware H.264 Stream (~33°C)</video:title>
+      <video:description>Why do most Android remote control apps heat up your phone and drain battery within minutes? In Feature Episode 01 of 20, see how BrioDesk v2.5.1 prioritizes hardware-accelerated H.264 encoding and Zero-Lag Auto-Pilot to hold ~33°C and smooth 60 FPS over Indian 4G, 5G (Jio, Airtel, Vi), and Wi-Fi. Host screen sharing is free forever with no login or card required, and Pro Controller includes a 5-day free trial.</video:description>
+      <video:content_loc>https://100techtoi-dev.github.io/briodesk-site/videos/media/ep01-low-heat-h264.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-24T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://100techtoi-dev.github.io/briodesk-site/videos/ep02-encrypted-webrtc-tunnel.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://100techtoi-dev.github.io/briodesk-site/videos/media/ep02-encrypted-webrtc-tunnel.jpg</video:thumbnail_loc>
+      <video:title>BrioDesk Feature Ep 02/20: Encrypted WebRTC DTLS-SRTP Tunnel (Direct P2P First)</video:title>
+      <video:description>Clients often refuse remote phone support because they don&#x27;t trust unknown cloud servers with their screen. In Feature Episode 02 of 20, see how BrioDesk v2.5.1 encrypts every live session over a WebRTC DTLS-SRTP tunnel, connects direct peer-to-peer (P2P) first with zero cloud recording, and gives the Host an Auto-Expire countdown, Auto-Banking Privacy Shield, and instant 0ms Stop Sharing control.</video:description>
+      <video:content_loc>https://100techtoi-dev.github.io/briodesk-site/videos/media/ep02-encrypted-webrtc-tunnel.mp4</video:content_loc>
+      <video:duration>46</video:duration>
+      <video:publication_date>2026-12-24T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
   <url><loc>https://100techtoi-dev.github.io/briodesk-site/privacy.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://100techtoi-dev.github.io/briodesk-site/terms.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://100techtoi-dev.github.io/briodesk-site/refund.html</loc><lastmod>2026-12-24</lastmod></url>
