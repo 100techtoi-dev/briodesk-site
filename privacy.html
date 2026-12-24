@@ -2,89 +2,95 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Privacy Policy — BrioDesk</title>
   <meta name="description" content="DPDP Act 2023, GDPR, and CCPA/CPRA Privacy Policy and Android permission disclosures for BrioDesk." />
-  <link rel="stylesheet" href="style.css" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://100techtoi-dev.github.io/briodesk-site/privacy.html" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <a href="index.html" class="brand">Brio<span>Desk</span></a>
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="privacy.html" class="active">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="refund.html">Refunds</a>
-      </nav>
-    </div>
-  </header>
-  <main class="wrap">
-    <section class="hero legal">
-      <div class="eyebrow">Effective Date: December 22, 2026 &middot; DPDP Act 2023 / GDPR / CCPA Compliant</div>
-      <h1>Privacy Policy</h1>
-      <p class="lead">
-        BrioDesk is built for private, consent-driven remote screen sharing, technical support, and opt-in device management.
-        This policy explains what permissions BrioDesk requests, what minimal data is processed, our sub-processors, and how you can delete your data directly in-app.
-      </p>
+  <div class="bg-stack" aria-hidden="true">
+    <canvas id="gpuShaderCanvas"></canvas>
+    <canvas id="fallbackCanvas"></canvas>
+    <div class="bg-vignette"></div>
+  </div>
+  <canvas id="sandCardCanvas" aria-hidden="true"></canvas>
 
-      <h2>1. Zero Cloud Screen Recording or Media Storage</h2>
-      <p>
-        Screen video streams, optional live camera feeds, remote touch coordinates, laser annotations, clipboard payloads, and peer-to-peer file transfers travel
-        in real time over encrypted peer-to-peer WebRTC channels (DTLS-SRTP) only during an active session explicitly approved by the device owner (or protected by the owner&rsquo;s Unattended Counter PIN).
-        BrioDesk never records, inspects, archives, or sells your screen content on cloud servers. Optional MP4 recordings or PDF reports stay exclusively on your own device storage.
-      </p>
+  <main class="page-flow">
+    <section class="page-slot">
+      <article class="sand-page">
+        <div class="pg-nav-top">
+          <a class="pg-link" href="index.html">Home</a>
+          <a class="pg-link" href="privacy.html">Privacy</a>
+          <a class="pg-link" href="terms.html">Terms</a>
+          <a class="pg-link" href="refund.html">Refunds</a>
+        </div>
+        <span class="pg-brand">BRIODESK</span>
+        <span class="pg-kicker">EFFECTIVE DATE: DECEMBER 22, 2026 &middot; DPDP ACT 2023 / GDPR / CCPA COMPLIANT</span>
+        <h1>Privacy Policy</h1>
+        <p class="pg-lead">
+          BrioDesk is built for private, consent-driven remote screen sharing, technical support, and opt-in device management. This policy explains what permissions BrioDesk requests, what minimal data is processed, our sub-processors, and how you can delete your data directly in-app.
+        </p>
 
-      <h2>2. Prominent Android Permission Disclosures</h2>
-      <ul class="list">
-        <li><strong>Screen Capture (MediaProjection API):</strong> Used strictly to capture and stream the host display after explicit in-app disclosure and Android system consent.</li>
-        <li><strong>Accessibility Service (AccessibilityService API):</strong> Used strictly to dispatch authorized remote taps, swipes, navigation, and text input during active sessions, plus on-device Auto-Banking Privacy Shield and opt-in App Kiosk Lock. BrioDesk never harvests passwords, messages, or background keystrokes when idle.</li>
-        <li><strong>Display Over Other Apps (SYSTEM_ALERT_WINDOW):</strong> Used to display the always-visible Turn Off safety pill and temporary pass-through laser annotations.</li>
-        <li><strong>Camera &amp; Microphone (Optional):</strong> Requested only if you explicitly enable Live Camera Assist or voice audio.</li>
-        <li><strong>Location (Optional — Live Geofence Guard):</strong> Requested only after prominent disclosure when you explicitly enable Safe Zone perimeter monitoring. Evaluated on-device and never used for advertising.</li>
-        <li><strong>Installed Apps List &amp; Clipboard (Optional):</strong> Accessed only when explicitly triggered during Remote App Manager, Kiosk Lock setup, or manual clipboard sync.</li>
-      </ul>
+        <h3>1. Zero Cloud Screen Recording or Media Storage</h3>
+        <p class="pg-body">
+          Screen video streams, optional live camera feeds, remote touch coordinates, laser annotations, clipboard payloads, and peer-to-peer file transfers travel in real time over encrypted peer-to-peer WebRTC channels (DTLS-SRTP) only during an active session explicitly approved by the device owner (or protected by the owner&rsquo;s Unattended Counter PIN). BrioDesk never records, inspects, archives, or sells your screen content on cloud servers. Optional MP4 recordings or PDF reports stay exclusively on your own device storage.
+        </p>
 
-      <h2>3. Data We Process &amp; Opt-In Crash Diagnostics</h2>
-      <ul class="list">
-        <li><strong>Device Identifier &amp; License Status:</strong> A generated 6-digit Device ID, hardware-attested anti-abuse fingerprint hash, and license expiry timestamp are processed solely to enforce the 5-day trial and Paid Controller / Free Host entitlements.</li>
-        <li><strong>Opt-In Crash &amp; Bug Diagnostics (Off by Default):</strong> Crash reporting is strictly <strong>opt-in</strong> under India DPDP Act 2023, EU/UK GDPR, and CCPA. When enabled by you, emails, OTPs, UPI PINs, and auth tokens are automatically scrubbed before upload, and logs auto-expire within 30 days.</li>
-        <li><strong>Optional Shop Alias &amp; Branding:</strong> Stored only if you configure a custom <code>shop@brio</code> alias.</li>
-        <li><strong>Transient Signaling Metadata:</strong> Room IDs and WebRTC handshake messages exist in memory only while connecting and are discarded when closed.</li>
-      </ul>
+        <h3>2. Prominent Android Permission Disclosures</h3>
+        <ul class="pg-list">
+          <li>&bull; <strong>Screen Capture (MediaProjection API):</strong> Used strictly to capture and stream the host display after explicit in-app disclosure and Android system consent.</li>
+          <li>&bull; <strong>Accessibility Service (AccessibilityService API):</strong> Used strictly to dispatch authorized remote taps, swipes, navigation, and text input during active sessions, plus on-device Auto-Banking Privacy Shield and opt-in App Kiosk Lock. BrioDesk never harvests passwords, messages, or background keystrokes when idle.</li>
+          <li>&bull; <strong>Display Over Other Apps (SYSTEM_ALERT_WINDOW):</strong> Used to display the always-visible Turn Off safety pill and temporary pass-through laser annotations.</li>
+          <li>&bull; <strong>Camera &amp; Microphone (Optional):</strong> Requested only if you explicitly enable Live Camera Assist or voice audio.</li>
+          <li>&bull; <strong>Location (Optional &mdash; Live Geofence Guard):</strong> Requested only after prominent disclosure when you explicitly enable Safe Zone perimeter monitoring. Evaluated on-device and never used for advertising.</li>
+          <li>&bull; <strong>Installed Apps List &amp; Clipboard (Optional):</strong> Accessed only when explicitly triggered during Remote App Manager, Kiosk Lock setup, or manual clipboard sync.</li>
+        </ul>
+      </article>
+    </section>
 
-      <h2>4. Transparent Sub-Processors &amp; Zero Data Sale</h2>
-      <ul class="list">
-        <li><strong>Railway Corp. (Cloud Infrastructure):</strong> Hosts encrypted HTTPS/WSS signaling, license verification, and opt-in scrubbed crash diagnostics.</li>
-        <li><strong>Dodo Payments (Merchant of Record):</strong> Processes subscription payments (India UPI / Global cards), global sales tax / GST compliance, and billing invoices.</li>
-        <li><strong>Zero Data Sale (CCPA/CPRA):</strong> BrioDesk does <strong>not</strong> sell, rent, or share personal data with third-party advertisers or data brokers.</li>
-      </ul>
+    <section class="page-slot">
+      <article class="sand-page">
+        <h3>3. Data We Process &amp; Opt-In Crash Diagnostics</h3>
+        <ul class="pg-list">
+          <li>&bull; <strong>Device Identifier &amp; License Status:</strong> A generated 6-digit Device ID, hardware-attested anti-abuse fingerprint hash, and license expiry timestamp are processed solely to enforce the 5-day trial and Paid Controller / Free Host entitlements.</li>
+          <li>&bull; <strong>Opt-In Crash &amp; Bug Diagnostics (Off by Default):</strong> Crash reporting is strictly opt-in under India DPDP Act 2023, EU/UK GDPR, and CCPA. When enabled by you, emails, OTPs, UPI PINs, and auth tokens are automatically scrubbed before upload, and logs auto-expire within 30 days.</li>
+          <li>&bull; <strong>Optional Shop Alias &amp; Branding:</strong> Stored only if you configure a custom <code>shop@brio</code> alias.</li>
+          <li>&bull; <strong>Transient Signaling Metadata:</strong> Room IDs and WebRTC handshake messages exist in memory only while connecting and are discarded when closed.</li>
+        </ul>
 
-      <h2>5. Your Rights &amp; In-App &ldquo;Delete My Data&rdquo;</h2>
-      <p>
-        Under India&rsquo;s DPDP Act 2023, GDPR, and CCPA/CPRA, you have the right to access, correct, withdraw consent, and erase your data.
-        You can disable opt-in diagnostics or permanently delete your cloud Shop Alias, server crash logs, hardware metadata, and local records directly inside the app via
-        <strong>Settings &rarr; Privacy, Legal &amp; Data Rights &rarr; Delete My Data</strong>, or by emailing
-        <a href="mailto:briodesk.help@gmail.com">briodesk.help@gmail.com</a>. An anonymized cryptographic anti-fraud hash may be retained strictly to prevent trial abuse, and Dodo Payments retains legally mandated tax invoices.
-      </p>
+        <h3>4. Transparent Sub-Processors &amp; Zero Data Sale</h3>
+        <ul class="pg-list">
+          <li>&bull; <strong>Railway Corp. (Cloud Infrastructure):</strong> Hosts encrypted HTTPS/WSS signaling, license verification, and opt-in scrubbed crash diagnostics.</li>
+          <li>&bull; <strong>Dodo Payments (Merchant of Record):</strong> Processes subscription payments (India UPI / Global cards), global sales tax / GST compliance, and billing invoices.</li>
+          <li>&bull; <strong>Zero Data Sale (CCPA/CPRA):</strong> BrioDesk does not sell, rent, or share personal data with third-party advertisers or data brokers.</li>
+        </ul>
 
-      <h2>6. Grievance Officer &amp; Data Protection Contact</h2>
-      <p>
-        <strong>Grievance Officer &amp; Owner:</strong> MD Tausif (Independent Developer)<br />
-        <strong>Address:</strong> Kolkata, West Bengal, India<br />
-        <strong>Email:</strong> <a href="mailto:briodesk.help@gmail.com">briodesk.help@gmail.com</a><br />
-        <strong>Response SLA:</strong> Acknowledgement within 24&ndash;48 hours; resolution within 15 business days.<br />
-        <strong>GitHub:</strong> <a href="https://github.com/100techtoi-dev" target="_blank" rel="noopener">github.com/100techtoi-dev</a>
-      </p>
+        <h3>5. Your Rights &amp; In-App &ldquo;Delete My Data&rdquo;</h3>
+        <p class="pg-body">
+          Under India&rsquo;s DPDP Act 2023, GDPR, and CCPA/CPRA, you have the right to access, correct, withdraw consent, and erase your data. You can disable opt-in diagnostics or permanently delete your cloud Shop Alias, server crash logs, hardware metadata, and local records directly inside the app via Settings &rarr; Privacy, Legal &amp; Data Rights &rarr; Delete My Data, or by emailing <a class="pg-link" href="mailto:briodesk.help@gmail.com">briodesk.help@gmail.com</a>. An anonymized cryptographic anti-fraud hash may be retained strictly to prevent trial abuse, and Dodo Payments retains legally mandated tax invoices.
+        </p>
+
+        <h3>6. Grievance Officer &amp; Data Protection Contact</h3>
+        <ul class="pg-list">
+          <li><strong>Grievance Officer &amp; Owner:</strong> MD Tausif (Independent Developer)</li>
+          <li><strong>Address:</strong> Kolkata, West Bengal, India</li>
+          <li><strong>Email:</strong> <a class="pg-link" href="mailto:briodesk.help@gmail.com">briodesk.help@gmail.com</a></li>
+          <li><strong>Response SLA:</strong> Acknowledgement within 24&ndash;48 hours; resolution within 15 business days.</li>
+          <li><strong>GitHub:</strong> <a class="pg-link" href="https://github.com/100techtoi-dev" target="_blank" rel="noopener">github.com/100techtoi-dev</a></li>
+        </ul>
+
+        <div class="pg-foot">
+          <span>&copy; 2026 BrioDesk &middot; Built by MD Tausif (Kolkata, India)</span>
+          <span><a class="pg-link" href="index.html">Home</a> &middot; <a class="pg-link" href="terms.html">Terms</a> &middot; <a class="pg-link" href="refund.html">Refunds</a></span>
+        </div>
+      </article>
     </section>
   </main>
-  <footer>
-    <div class="wrap foot-row">
-      <div>&copy; 2026 BrioDesk &middot; Built by <strong>MD Tausif</strong> (Kolkata, India) &middot; <a href="https://github.com/100techtoi-dev" target="_blank" rel="noopener">GitHub</a> &middot; <a href="mailto:briodesk.help@gmail.com">briodesk.help@gmail.com</a></div>
-      <div><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="refund.html">Refund Policy</a></div>
-    </div>
-  </footer>
+
+  <script src="gpu_backdrop.js"></script>
+  <script src="sand_audio.js"></script>
+  <script src="sand_cards.js"></script>
 </body>
 </html>
